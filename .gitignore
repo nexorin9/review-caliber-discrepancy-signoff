@@ -1,0 +1,49 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+target/
+
+# Logs
+logs/
+*.log
+
+# Cache directories
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Node.js
+node_modules/
+
+# Test coverage
+coverage/
+
+# Next.js
+.next/
+.nuxt/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+score.json
+*.tmp
+*.temp
+data/
+tmp/
+temp/
